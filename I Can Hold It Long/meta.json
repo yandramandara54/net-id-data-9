@@ -1,0 +1,28 @@
+{
+  "title": "I Can Hold It Long",
+  "description": "",
+  "tags": [],
+  "sourceFile": "I Can Hold It Long.mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "I Can Hold It Long.Indonesian.srt",
+      "cues": 1452,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "I Can Hold It Long.English.srt",
+      "cues": 1316,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T12:47:35Z"
+}
